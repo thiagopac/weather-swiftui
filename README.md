@@ -26,14 +26,18 @@ This repository is designed to share practical knowledge with quick, easy-to-con
 3. `WeatherClient` fetches weather using those coordinates.
 4. The UI updates when the response is decoded.
 
-## API Key
+## OpenWeather API Key
 
-This project currently uses OpenWeather endpoints.
-Set your API key in `Constants.Keys.weatherAPIKey`.
+This app uses OpenWeather APIs:
 
-If you also want a free API key for separate movie API practice, OMDb provides one with up to **1000 daily requests**:
+- Geocoding: `/geo/1.0/direct`
+- Current weather: `/data/2.5/weather`
 
-- https://www.omdbapi.com/apikey.aspx
+To get your API key:
+
+1. Create an account at https://openweathermap.org/
+2. Generate a key in your account dashboard
+3. Set it in `Constants.Keys.weatherAPIKey`
 
 ## Goal
 
